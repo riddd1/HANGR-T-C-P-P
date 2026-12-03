@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Delete your account — Hangr</title>
+<style>
+  :root {
+    --bg: #FAF8F4;
+    --surface: #FFFFFF;
+    --border: #E8E3DA;
+    --text: #211D18;
+    --text-muted: #6b6259;
+    --accent: #B98A5E;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  .wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 56px 24px 96px;
+  }
+  header {
+    margin-bottom: 40px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--border);
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+  .brand-mark {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: #211D18;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .brand-mark svg { width: 18px; height: 18px; }
+  .brand-name {
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: -0.3px;
+  }
+  h1 {
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    margin: 0 0 8px;
+  }
+  .effective {
+    color: var(--text-muted);
+    font-size: 14px;
+    margin: 0;
+  }
+  h2 {
+    font-size: 19px;
+    font-weight: 800;
+    margin: 40px 0 12px;
+    letter-spacing: -0.2px;
+  }
+  h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin: 24px 0 10px;
+  }
+  h2 .num { color: var(--accent); margin-right: 6px; }
+  p { margin: 0 0 14px; color: var(--text); }
+  ul { margin: 0 0 14px; padding-left: 22px; }
+  li { margin-bottom: 8px; }
+  a { color: var(--accent); text-decoration: underline; }
+  strong { font-weight: 700; }
+  .callout {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px 20px;
+    margin: 0 0 28px;
+    font-size: 14px;
+    color: var(--text-muted);
+  }
+  footer {
+    margin-top: 56px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+    color: var(--text-muted);
+    font-size: 13px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="brand">
+      <div class="brand-mark">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 3.6a2 2 0 1 1 2 2v1.6" stroke="#FAF8F4" stroke-width="2" stroke-linecap="round"/>
+          <path d="M14 7.2 3 15.5c-.8.6-.4 1.9.6 1.9h16.8c1 0 1.4-1.3.6-1.9L10 7.2" stroke="#FAF8F4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <div class="brand-name">Hangr</div>
+    </div>
+    <h1>Delete your account</h1>
+    <p class="effective">Hangr: Closet &amp; Outfits</p>
+  </header>
+
+  <h2>In the app</h2>
+  <ul>
+    <li>Open Hangr and go to <strong>Closet</strong>.</li>
+    <li>Tap your <strong>profile circle</strong>, then <strong>Settings</strong>.</li>
+    <li>Scroll to the bottom and <strong>press and hold "Hold to delete account"</strong>, then confirm.</li>
+  </ul>
+
+  <h2>By email</h2>
+  <p>If you can't open the app, email <a href="mailto:ridwanwiseman@gmail.com?subject=Delete%20my%20Hangr%20account">ridwanwiseman@gmail.com</a> from the email address on your account, with the subject "Delete my Hangr account". We will delete it within 30 days.</p>
+
+  <h2>What is deleted</h2>
+  <ul>
+    <li>Your sign-in (email, Google or Apple);</li>
+    <li>Your profile and style answers;</li>
+    <li>Closet photos and item details backed up on our servers, and saved outfits;</li>
+    <li>Stylist chats, credit history, unused credits, feedback posts and AI reports.</li>
+  </ul>
+  <p><strong>Deleting cannot be undone.</strong> Unused bought credits are lost. Deleting your account does not cancel a subscription: cancel it in the App Store or Google Play.</p>
+
+  <h2>What may be kept</h2>
+  <ul>
+    <li>Technical records of AI use (counts and costs, no photos) linked to a random account ID;</li>
+    <li>On Android, a scrambled (hashed) form of your email and the number of free Beautify uses, so free credits can't be claimed again;</li>
+    <li>Usage analytics held by PostHog, and purchase records held by RevenueCat, Apple or Google;</li>
+    <li>Anonymous setup and paywall feedback that isn't linked to your name or email.</li>
+  </ul>
+  <p>To ask us to remove these too, email the address above. We keep only what the law requires after that. See our <a href="privacy.html">Privacy Policy</a>.</p>
+
+  <footer>
+    © 2026 Hangr. All rights reserved.
+  </footer>
+
+</div>
+</body>
+</html>
